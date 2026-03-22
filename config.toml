@@ -6,16 +6,23 @@ parallel-jobs = 1
 
 # you can use rvmm-config-gen to generate a config
 
-[music]
-apkmirror-dlurl = "https://apkmirror.com/apk/google-inc/youtube-music/"
+[YouTube]
 build-mode = "module"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube"
+uptodown-dlurl = "https://youtube.en.uptodown.com/android"
+archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.google.android.youtube"
 
-[youtube]
-apkmirror-dlurl = "https://apkmirror.com/apk/google-inc/youtube/"
+
+[Music]
 build-mode = "module"
+arch = "both"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube-music"
+uptodown-dlurl = "https://youtube-music.en.uptodown.com/android"
+archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.google.android.apps.youtube.music"
 
-[photos]
-apkmirror-dlurl = "https://apkmirror.com/apk/google-inc/photos/"
+[GooglePhotos]
 build-mode = "module"
-
-
+arch = "both"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/photos/"
+uptodown-dlurl = "https://google-photos.en.uptodown.com/android"
+archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.google.android.apps.photos"
